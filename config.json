@@ -36,7 +36,7 @@
     "min_severity": "info"
   },
   "bsi_wid": {
-    "enabled": true,
+    "enabled": false,
     "feed": "https://wid.cert-bund.de/content/public/securityAdvisory/rss",
     "min_severity": "severe",
     "product_keywords": []

@@ -6,7 +6,7 @@ Checks public feeds every 10 minutes and e-mails a digest of **new** alerts.
 |---|---|---|
 | NINA (BBK), region key `082210000000` | Civil protection (MoWaS, KATWARN, BIWAPP), DWD weather warnings, flood warnings | all (`minor`+) |
 | Presseportal – Polizeipräsidium Mannheim | Police press releases mentioning Heidelberg | all; escalated to `moderate` on keywords |
-| BSI WID / CERT-Bund | Cyber-security advisories | `severe` (= BSI "hoch" / "kritisch") |
+| BSI WID / CERT-Bund | Cyber-security advisories | **disabled** (set `bsi_wid.enabled` to `true` in config.json to turn back on) |
 
 Python standard library only, no packages to install.
 
